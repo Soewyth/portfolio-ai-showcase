@@ -20,8 +20,8 @@ This portfolio documents a long-term progression from machine learning foundatio
 |---|---|---|---|---|---|
 | 2025 | Titanic — Classification | Completed | Pandas, Scikit-Learn | Build a reproducible classification pipeline from baseline to improved model | [Repository](https://github.com/Soewyth/titanic-ml-foundations) |
 | 2025 | House Prices — Regression | In Progress | Pandas, Scikit-Learn | Build a regression pipeline with error analysis and ML industrialization | [Repository](https://github.com/Soewyth/house-prices-ml-foundations) |
-| 2025 | MLOps Mini-Stack | Planned | MLflow, GitHub Actions, Docker, FastAPI | Prove production-oriented ML practices: tracking, versioning, CI, and API serving | [Repository](https://github.com/Soewyth/house-prices-ml-foundations) |
-| 2026 | CNN MNIST — Deep Learning Vision | Planned | PyTorch, Computer Vision | Learn CNN fundamentals and stable training practices | Coming soon |
+| 2025 | MLOps Mini-Stack | Planned | MLflow, GitHub Actions, Docker, FastAPI | Prove production-oriented ML practices: tracking, versioning, CI, and API serving | [Repository](https://github.com/Soewyth/mlops-mini-stack) |
+| 2026 | CNN MNIST — Deep Learning Vision | Planned | PyTorch, Computer Vision | Learn CNN fundamentals and stable training practices | [Repository](https://github.com/Soewyth/cnn_mnist) |
 | 2026 | CNN CIFAR-10 — Advanced Vision | Planned | PyTorch, Transfer Learning | Work on real-image classification and performance improvement | Coming soon |
 | 2026 | Smart Inspection System — Industrial Vision | Planned | FastAPI, Streamlit, Docker, Computer Vision | Build an anomaly detection demo for industrial components | Coming soon |
 | 2027 | Semantic Search Engine — CLIP (Image ↔ Text) | Planned | Transformers, Embeddings, Chroma/Qdrant | Build a semantic image-text retrieval system | Coming soon |

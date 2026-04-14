@@ -9,7 +9,7 @@
 **Deliverables:** Pipeline, metrics (Precision / Recall / F1), model comparison.
 
 ### House Prices — Regression
-**Status:** In Progress  
+**Status:** Completed  
 **Objective:** Build a regression project with error analysis and integrated ML industrialization.  
 **Stack:** Pandas, Scikit-Learn, MLflow, GitHub Actions, Docker, FastAPI  
 **Deliverables:** Metrics (MAE / RMSE), error analysis, experiment tracking, CI, API endpoints (`/predict`, `/health`), and reproducible artifacts.
@@ -17,7 +17,7 @@
 ## 2026 — Deep Learning & Industrial Vision
 
 ### CNN MNIST — Deep Learning Vision
-**Status:** Planned  
+**Status:** In Progress  
 **Objective:** Learn CNN fundamentals and master stable training.  
 **Key Skills:** Overfitting control, data augmentation, loss / accuracy analysis.  
 **Deliverables:** Notebook, training curves, short report on overfitting and augmentation.
