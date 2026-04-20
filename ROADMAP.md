@@ -14,46 +14,46 @@
 **Stack:** Pandas, Scikit-Learn, MLflow, GitHub Actions, Docker, FastAPI  
 **Deliverables:** Metrics (MAE / RMSE), error analysis, experiment tracking, CI, API endpoints (`/predict`, `/health`), and reproducible artifacts.
 
+---
+
 ## 2026 — Deep Learning & Industrial Vision
 
 ### CNN MNIST — Deep Learning Vision
-**Status:** In Progress  
+**Status:** Completed  
 **Objective:** Learn CNN fundamentals and master stable training.  
-**Key Skills:** Overfitting control, data augmentation, loss / accuracy analysis.  
+**Stack:** PyTorch, torchvision
 **Deliverables:** Notebook, training curves, short report on overfitting and augmentation.
 
 ### CNN CIFAR-10 — Advanced Vision
-**Status:** Planned  
+**Status:** Planned 
 **Objective:** Increase complexity with real-image classification and improve performance.  
-**Approach:** Transfer learning (ResNet / VGG), hyperparameter tuning.  
+**Stack:** PyTorch, torchvision, ResNet / VGG
 **Deliverables:** Architecture comparison, performance dashboard, results and limitations.
 
 ### Smart Inspection System — Industrial Vision
-**Status:** Planned  
-**Scope:** Anomaly detection on industrial components using MVTec.  
-**Architecture:** FastAPI API + Streamlit UI + Docker.  
-**Additional Feature:** Automatic PDF report generation with scores, timestamps, and history.  
-**Deliverables:** Demo-ready application, KPI monitoring (Precision / Recall / FPS), results export.
+**Status:** Planned
+**Objective:** Build an anomaly detection demo on industrial components.
+**Stack:** PyTorch, FastAPI, Streamlit, Docker
+**Deliverables:** Demo-ready application, KPI monitoring (Precision / Recall / FPS), automatic PDF report generation, results export.
 
 ---
 
 ## 2027 — Vision-Language & Generative AI
 
 ### Semantic Search Engine — CLIP (Image ↔ Text)
-**Status:** Planned  
-**Scope:** Retrieve an image from a text query, and retrieve text-related matches from an image.  
-**Tech:** Transformers, embeddings, vector database (Chroma / Qdrant).  
-**Additional Feature:** VLM analysis — *"Describe why this part is rejected."*  
-**Deliverables:** Interactive demo, Recall@K evaluation, cosine similarity benchmark.
+**Status:** Planned
+**Objective:** Build a semantic image-text retrieval system.
+**Stack:** Transformers, Embeddings, Chroma / Qdrant
+**Deliverables:** Interactive demo, Recall@K evaluation, cosine similarity benchmark, VLM scene analysis.
 
 ---
 
 ## 2028 — Edge AI & Optimization
 
 ### Edge AI Benchmark — ONNX & Quantization
-**Status:** Planned  
-**Objective:** Optimize a model for embedded or real-time inference.  
-**Tech:** ONNX export, INT8 / FP16 quantization, latency / FPS profiling.  
+**Status:** Planned
+**Objective:** Optimize a model for embedded or real-time inference.
+**Stack:** PyTorch, ONNX
 **Deliverables:** Latency vs Accuracy table, reproducible scripts, webcam demo.
 
 ---
@@ -62,6 +62,6 @@
 
 ### Collaborative Robot
 **Status:** Planned  
-**Scope:** Assistant robot for follow, pick-and-place, or simple navigation tasks.  
-**Core Direction:** Fusion of perception, multimodal AI, and edge AI in real time.  
+**Objective:** Build a robotics-oriented assistant combining perception, multimodal AI, and edge inference in real time.
+**Stack:** Perception, Multimodal AI, Edge AI
 **Deliverables:** Demo video, architecture documentation, Docker Compose setup, stability / latency benchmark.
