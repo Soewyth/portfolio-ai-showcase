@@ -22,7 +22,7 @@ This portfolio documents a structured progression from ML foundations to product
 | 2025 | House Prices — Regression                    | Completed   | Pandas, Scikit-Learn                        | Build a regression pipeline with error analysis and ML industrialization          | [Repository](https://github.com/Soewyth/house-prices-ml-foundations) |
 | 2025 | MLOps Mini-Stack                             | Completed   | MLflow, GitHub Actions, Docker, FastAPI     | Prove production-oriented ML practices: tracking, versioning, CI, and API serving | [Repository](https://github.com/Soewyth/mlops-mini-stack)            |
 | 2026 | CNN MNIST — Deep Learning Vision             | Completed   | PyTorch, Computer Vision                    | Learn CNN fundamentals and stable training practices                              | [Repository](https://github.com/Soewyth/cnn_mnist)                   |
-| 2026 | CNN CIFAR-10 — Advanced Vision               | Planned | PyTorch, Transfer Learning                  | Work on real-image classification and performance improvement                     | Coming soon                                                          |
+| 2026 | CNN CIFAR-10 — Advanced Vision               | Completed | PyTorch, Transfer Learning                  | Work on real-image classification and performance improvement                     | [Repository](https://github.com/Soewyth/cnn-cifar-10)                 |
 | 2026 | Smart Inspection System — Industrial Vision  | Planned     | FastAPI, Streamlit, Docker, Computer Vision | Build an anomaly detection demo for industrial components                         | Coming soon                                                          |
 | 2027 | Semantic Search Engine — CLIP (Image ↔ Text) | Planned     | Transformers, Embeddings, Chroma/Qdrant     | Build a semantic image-text retrieval system                                      | Coming soon                                                          |
 | 2028 | Edge AI Benchmark — ONNX & Quantization      | Planned     | ONNX, Quantization, Profiling               | Optimize a model for embedded / real-time inference                               | Coming soon                                                          |
@@ -30,9 +30,7 @@ This portfolio documents a structured progression from ML foundations to product
 
 ## Current Focus
 
-Currently working on deep learning fundamentals and computer vision:
-CNN architectures, training stability, transfer learning (CIFAR-10),
-building toward industrial vision and anomaly detection.
+CIFAR-10 was just completed, and the next focus is Smart Inspection System — an industrial vision project focused on anomaly detection 
 
 ## Repository Strategy
 

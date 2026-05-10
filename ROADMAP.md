@@ -25,10 +25,10 @@
 **Deliverables:** Notebook, training curves, short report on overfitting and augmentation.
 
 ### CNN CIFAR-10 — Advanced Vision
-**Status:** Planned 
-**Objective:** Increase complexity with real-image classification and improve performance.  
-**Stack:** PyTorch, torchvision, ResNet / VGG
-**Deliverables:** Architecture comparison, performance dashboard, results and limitations.
+**Status:** Completed
+**Objective:** Increase complexity with real-image classification using transfer learning and fine-tuning strategies.
+**Stack:** PyTorch, torchvision, ResNet18
+**Deliverables:** 3 comparative runs (41% → 95.5% accuracy), fine-tuning strategy analysis, dynamic comparison report, training curves, overfitting detection and analysis.
 
 ### Smart Inspection System — Industrial Vision
 **Status:** Planned
