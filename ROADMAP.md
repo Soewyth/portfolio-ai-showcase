@@ -34,26 +34,38 @@
 - **Stack:** PyTorch, torchvision, ResNet18
 - **Deliverables:** 3 comparative runs (41% → 95.5% accuracy), fine-tuning strategy analysis, dynamic comparison report, training curves, overfitting detection and analysis.
 
-## 2026-2027 — Industrial Vision & Edge AI
+## 2026: Industrial Vision & Edge AI
 
-### Smart Inspection Edge Platform — Industrial Vision & Edge AI
+### Smart Inspection Edge Platform: Industrial Vision & Edge AI
 
-- **Status:** In Progress
+- **Status:** Phase 1 completed (December 2026), Phase 2 on hold
+- **Repository:** [smart-inspection-edge-platform](https://github.com/dhesdin/smart-inspection-edge-platform)
 - **Positioning:** First step toward embodied AI, focused on the perception and real-time deployment layer of an industrial intelligent system.
-- **Current status:** Data pipeline (MVTec AD dataset) tested and validated end-to-end; anomaly detection methods (PaDiM, STFPM) implementation in progress.
 
-#### Phase 1 — Software Platform (Sept 2026 → Feb 2027)
+#### Phase 1: Software Platform (completed, December 2026)
 
-- **Objective:** Build a production-ready anomaly detection application for industrial components.
-- **Dataset:** MVTec AD or equivalent industrial anomaly detection dataset.
-- **Stack:** PyTorch, FastAPI, Streamlit, Docker, GitHub Actions
-- **Deliverables:** Demo-ready application, API endpoints (`/predict`, `/health`, `/metrics`), Streamlit dashboard, KPI monitoring (Precision / Recall / F1 / FPS), automatic PDF report generation, results export, CI pipeline.
+- **Objective:** Build an anomaly detection application for industrial components.
+- **Dataset:** MVTec AD
+- **Stack:** PyTorch, FastAPI, Streamlit, Docker Compose, GitHub Actions
+- **Deliverables:** PaDiM and STFPM re-implemented from scratch, pre-registered P95 decision threshold, API endpoints (`/health`, `/models`, `/predict`, `/metrics`), Streamlit dashboard, PDF session report, Docker Compose (2 services), CI pipeline (ruff + pytest, 229 tests).
+- **Results on `cable`:** STFPM F1 0.795 (Precision 0.969, Recall 0.674), image AUROC 0.936; PaDiM F1 0.658.
+- **Results on `bottle`:** image AUROC 1.000 for STFPM, 0.994 for PaDiM.
+- **GPU throughput (RTX 3070 Ti, batch 1):** PaDiM ~582 FPS, STFPM ~456 FPS.
 
-#### Phase 2 — Edge AI Deployment (Feb 2027 → May 2027)
+#### Phase 2: Edge AI Deployment (on hold)
 
 - **Objective:** Optimize and deploy the inspection model on embedded hardware for real-time inference.
-- **Stack:** ONNX, ONNX Runtime / TensorRT (C++ inference API), Jetson Orin Nano or equivalent edge device
-- **Deliverables:** ONNX export, FP16 / INT8 quantization, FPS and latency benchmark, CPU vs GPU vs optimized inference comparison table, real-time webcam demo.
+- **Stack:** ONNX, TensorRT (C++), Jetson
+
+---
+
+## Next: Mobile Robotics
+
+### Autonomous Mobile Robot
+
+- **Status:** In preparation
+- **Objective:** Build an autonomous mobile robot, in simulation first, covering mapping and navigation.
+- **Stack:** ROS2
 
 ---
 
@@ -68,9 +80,10 @@
 
 ---
 
-## 2028 — Master Year 1 & Capstone Preparation
+## 2028: Engineering Degree & Capstone Preparation
 
 - **Status:** Planned
+- **Context:** Engineering degree through an apprenticeship (target: Sept 2027 to Sept 2030), focused on perception and robotics.
 - **Objective:** Deepen computer vision, perception, and 3D/spatial perception while preparing the final robotics/perception capstone.
 - **Deliverables:** Academic projects, research notes, technical reports, architecture draft, and capstone topic definition.
 
