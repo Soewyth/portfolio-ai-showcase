@@ -1,6 +1,6 @@
 # AI Portfolio Showcase
 
-Trained as an Automation Engineer (BTS in Electrical Engineering, 2020), with more than 5 years of experience in the industrial field, especially in robotics and supervision. I worked on projects with international teams, and decided to transition into AI, with the **following goal:** become a Perception Engineer specialized in embedded, real-time perception for robotic systems (Edge AI, CV, ROS2).
+Trained as an Automation Technician (BTS in Electrical Engineering, 2020), with 7 years in industry, 5 as an automation technician, especially in robotics and supervision. I worked on projects with international teams, and decided to transition into AI, with the **following goal:** become a Perception Engineer specialized in embedded, real-time perception for robotic systems (Edge AI, CV, ROS2).
 A structured portfolio of projects in machine learning, deep learning, computer vision, MLOps, industrial vision, edge AI, and applied perception systems.
 
 ## Purpose
