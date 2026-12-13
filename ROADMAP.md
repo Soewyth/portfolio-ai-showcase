@@ -63,20 +63,10 @@
 
 ### Autonomous Mobile Robot
 
-- **Status:** In preparation
-- **Objective:** Build an autonomous mobile robot, in simulation first, covering mapping and navigation.
-- **Stack:** ROS2
-
----
-
-## 2027 — 3D Vision & Geometric Perception
-
-### 3D Vision — Fundamentals
-
-- **Status:** Planned
-- **Objective:** Close the portfolio's 3D perception gap before the robotics capstone — camera geometry, stereo vision, point clouds, first SLAM contact.
-- **Stack:** Python, OpenCV, Open3D, NumPy, Matplotlib
-- **Deliverables:** Camera calibration pipeline, stereo depth reconstruction, point cloud processing (ICP), visual odometry synthesis project, published on GitHub.
+- **Status:** In preparation (starting January 2027)
+- **V1:** ROS2 and a 2D LiDAR in simulation, mapping and navigation with existing building blocks (slam_toolbox, Nav2).
+- **V2:** camera perception written from scratch: calibration, stereo depth, point clouds, visual odometry.
+- **Stack:** ROS2, 2D LiDAR, slam_toolbox, Nav2
 
 ---
 

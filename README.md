@@ -14,8 +14,7 @@ The long-term goal is to build a coherent technical path toward a career as a Pe
 - **2025 — ML Foundations**
 - **2026 — Deep Learning & Computer Vision**
 - **2026: Industrial Vision** (Smart Inspection, Phase 1 completed)
-- **Next: Autonomous Mobile Robot** (in preparation)
-- **2027 — 3D Vision & Geometric Perception**
+- **Next: Autonomous Mobile Robot** (in preparation, starting January 2027)
 - **2028: Engineering Degree & Capstone Preparation**
 - **2029 — Robotics Capstone**
 
@@ -28,8 +27,7 @@ The long-term goal is to build a coherent technical path toward a career as a Pe
 | 2026      | CNN MNIST — Deep Learning Vision                             | Completed | PyTorch, Computer Vision                                                    | Learn CNN fundamentals and stable training practices                                                                     | [Repository](https://github.com/dhesdin/cnn_mnist)                   |
 | 2026      | CNN CIFAR-10 — Advanced Vision                               | Completed | PyTorch, Transfer Learning, ResNet18                                        | Work on real-image classification, transfer learning, and performance improvement                                        | [Repository](https://github.com/dhesdin/cnn-cifar-10)                |
 | 2026      | Smart Inspection Edge Platform: Industrial Vision & Edge AI  | Phase 1 completed (Dec 2026), Phase 2 on hold | PyTorch, FastAPI, Streamlit, Docker Compose, GitHub Actions                 | Re-implement PaDiM and STFPM from scratch on MVTec AD and serve them through an API and a dashboard                      | [Repository](https://github.com/dhesdin/smart-inspection-edge-platform) |
-| Next      | Autonomous Mobile Robot                                      | In preparation | ROS2                                                                        | Build an autonomous mobile robot, simulation first, covering mapping and navigation                                      | Coming soon                                                          |
-| 2027      | 3D Vision — Fundamentals                                     | Planned   | Python, OpenCV, Open3D, ORB-SLAM                                            | Close the portfolio's 3D perception gap before the robotics capstone: camera geometry, stereo vision, point clouds, first SLAM contact | Coming soon                                                          |
+| Next      | Autonomous Mobile Robot                                      | In preparation (starting January 2027) | ROS2, 2D LiDAR, slam_toolbox, Nav2                                          | V1: ROS2 and a 2D LiDAR in simulation, mapping and navigation with existing building blocks (slam_toolbox, Nav2). V2: camera perception written from scratch: calibration, stereo depth, point clouds, visual odometry. | Coming soon                                                          |
 | 2028      | Engineering Degree & Capstone Preparation                    | Planned   | Computer Vision, Perception, 3D Vision, Research                            | Deepen perception skills through engineering coursework and prepare the final robotics/perception capstone                  | To be defined                                                        |
 | 2029      | Collaborative Robot Perception Platform                      | Planned   | Computer Vision, Multimodal AI, Edge AI, Docker Compose, ROS2 (incl. one critical node in C++) | Build a robotics-oriented perception platform combining vision, multimodal AI, edge inference, and real-time interaction | Coming soon                                                          |
 
@@ -58,9 +56,12 @@ Results:
 
 Planned scope: ONNX export, TensorRT inference in C++, deployment on Jetson.
 
-### Next Project: Autonomous Mobile Robot (in preparation)
+### Next Project: Autonomous Mobile Robot
 
-An autonomous mobile robot built with ROS2, in simulation first, covering mapping and navigation.
+Status: In preparation (starting January 2027)
+
+- V1: ROS2 and a 2D LiDAR in simulation, mapping and navigation with existing building blocks (slam_toolbox, Nav2).
+- V2: camera perception written from scratch: calibration, stereo depth, point clouds, visual odometry.
 
 ## Repository Strategy
 
